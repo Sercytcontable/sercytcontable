@@ -1,0 +1,27 @@
+# Sercyt Contable – Sitio estático
+
+Incluye: `index.html`, `servicios.html`, `nosotros.html`, `contacto.html`, y carpeta `assets/` (CSS + imágenes).
+
+## Cómo publicarlo GRATIS (3 opciones)
+
+### Opción A) Netlify (muy fácil)
+1. Entra a https://app.netlify.com/ y crea cuenta (con Google).
+2. Clic **Add new site → Deploy manually**.
+3. Arrastra la carpeta completa o el ZIP que adjunto.
+4. Listo: te dará una URL. Puedes cambiar el nombre en **Site settings → Domain**.
+
+### Opción B) Vercel
+1. Entra a https://vercel.com/ y crea cuenta.
+2. Crea proyecto **"Other"** y sube la carpeta/ZIP.
+3. Deploy y listo.
+
+### Opción C) GitHub Pages
+1. Crea un repositorio nuevo en GitHub (público).
+2. Subes todo el contenido (archivos y carpetas).
+3. En **Settings → Pages**: Source = **Deploy from a branch**, Branch = **main**, carpeta **/**.
+4. Guarda y espera unos segundos; tu sitio quedará publicado.
+
+---
+
+**Contacto**  
+Tel: 0999221595 · Email: recursoshumanos@sercytcontable.com · Dirección: La Fragata Mz 2254 Sl 05 · Ecuador
